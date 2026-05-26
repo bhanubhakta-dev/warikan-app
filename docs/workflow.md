@@ -109,17 +109,16 @@ Exit checks:
 ## 4) Suggested File Structure
 
 - index.html
-- styles.css
-- app.js
-- storage.js
-- models.js
-- calculations.js
-- groups.js
-- members-categories.js
-- expenses.js
-- settlements.js
-- reports.js
-- backup.js
+- events.html
+- welcome.html
+- src/css/styles.css
+- src/js/app.js
+- src/js/events.js
+- src/js/storage.js
+- src/js/models.js
+- src/js/groups.js
+- src/js/members-categories.js
+- docs/testflow.md
 
 ## 5) Development Workflow (Daily)
 

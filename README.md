@@ -17,14 +17,15 @@ It helps you:
 - JavaScript (vanilla)
 - localStorage (client-side persistence)
 
-## Project Files
+## Project Structure
 
 - `welcome.html`: landing page
-- `events.html` + `events.js`: event management
-- `index.html` + `app.js`: main dashboard (expenses, balances, history)
-- `styles.css`: UI styles
-- `workflow.md`: implementation workflow notes
-- `testflow.md`: manual QA flow
+- `events.html`: event management entry page
+- `index.html`: main dashboard entry page
+- `src/js/`: application scripts
+- `src/css/styles.css`: shared UI styles
+- `docs/workflow.md`: implementation workflow notes
+- `docs/testflow.md`: manual QA flow
 
 ## How to Run
 
